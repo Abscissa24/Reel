@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Reel
+GenericName=Video Player
+Exec=reel %f
+Icon=reel
+Categories=AudioVideo;Video;Player;
+MimeType=video/mp4;video/x-matroska;video/webm;video/quicktime;video/x-msvideo;video/ogg;video/x-flv;video/x-ms-wmv;video/mp2t;
+StartupWMClass=reel
